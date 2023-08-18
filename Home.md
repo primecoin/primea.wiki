@@ -13,5 +13,6 @@ AsRock IMB-183                 i7-4785T                            noise when po
                                                                    Unigine Valley crashes with sound turned on when throttling
 Aaeon EMB-H81B                 i7-4765T     NixOS 23.05 Plasma     BIOS default has CPU turbo disabled
                                                                    Mouse lagging with Unigine Valley on 22.10 Gnome
-Gigabyte GA-H110TN GSM PLUS
+Gigabyte GA-H110TN GSM PLUS    Celeron      NixOS 22.11 Gnome
+                               G3900
 ```
