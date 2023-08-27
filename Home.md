@@ -15,4 +15,5 @@ Aaeon EMB-H81B                 i7-4765T     NixOS 23.05 Plasma     BIOS default 
                                                                    Mouse lagging with Unigine Valley on 22.10 Gnome
 Gigabyte GA-H110TN GSM PLUS    Celeron      NixOS 22.11 Gnome      RAM support only up to total 32GB (1x32 or 2x16)
                                G3900
+Asus H610T D4 CSM              i3-12100T                           BIOS: Monitor->Fan Speed Monitor->CPU Fan Speed->Ignore
 ```
