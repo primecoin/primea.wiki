@@ -35,9 +35,10 @@ Gigabyte GA-H110TN GSM PLUS    Celeron      NixOS 22.11 Gnome      RAM support o
 Aaeon EMB-H81B                 i7-4765T     NixOS 23.05 Plasma     BIOS default has CPU turbo disabled
                                                                    Mouse lagging with Unigine Valley on 22.11 Gnome
 
+AsRock IMB-183                 i7-4785T                            noise when powered off
+                                                                   Unigine Valley crashes with sound turned on when throttling
+
 Asus H81T                      i7-4765T                            Gnome task bar startup hang, not usable
                                                                    Plasma desktop empty but start menu working
 
-AsRock IMB-183                 i7-4785T                            noise when powered off
-                                                                   Unigine Valley crashes with sound turned on when throttling
 ```
