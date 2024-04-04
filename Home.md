@@ -15,7 +15,7 @@ Primea is under initial design and testing process.
 
 ### Certificate of Authenticity
 
-Each unit comes with COA as Primea was designed to be a potential future collectible. COAs consist of custom optical discs with private keys. The first deposit into the associated address makes the COA live on Primecoin blockchain. Primea COA addresses start with `APrimea`. The current live COAs are:
+Each unit comes with COA as Primea is designed to be a potential future collectible. COAs consist of custom optical discs with private keys. The first deposit into the associated address makes the COA live on Primecoin blockchain. Primea COA addresses start with `APrimea`. The current live COAs are:
 
 * [`APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56.htm) - initial development sample manufactured in 2023.
 
@@ -26,8 +26,8 @@ Currently testing is performed on various motherboards and NixOS.
 ```
 Motherboard                    CPU          OS Qualified           Issues
 ------------------------------------------------------------------------------------------------------------------------------
-Asus H610T D4 CSM              i3-12100T    NixOS 23.05 Gnome      BIOS: Monitor->Fan Speed Monitor->CPU Fan Speed->Ignore
-                               i5-12500T    NixOS 23.05 Plasma
+Asus H610T D4 CSM              i5-12500T    NixOS 23.05 Gnome      BIOS: Monitor->Fan Speed Monitor->CPU Fan Speed->Ignore
+                               i3-12100T    NixOS 23.05 Plasma
 
 Gigabyte GA-H110TN GSM PLUS    Celeron      NixOS 22.11 Gnome      RAM support only up to total 32GB (1x32 or 2x16)
                                G3900                               12V power - user mistake of 19V insertion possible
