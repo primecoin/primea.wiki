@@ -2,6 +2,25 @@ Welcome to the Primea Wiki!
 
 Primea is under initial design and testing process.
 
+### Planned Features
+
+* Primecoin themed with Prime-Chain Proof-of-Work encoded in design
+* Fanless PC, 35-watt CPU
+* Thin Mini-ITX standard
+* Designed for extreme durability, serviceability and upgradability
+* Easy self repair or use local repair shop, say no to planned obsolescence
+* Technical support at Primecoin Discord
+* Date coded with serial number on Primecoin network in the form of a wallet account
+* Accompanying custom made optical disc as certificate of authenticity
+
+### Certificate of Authenticity
+
+Each unit comes with COA as Primea was designed to be a potential future collectible. COAs consist of custom optical discs with private keys. The first deposit into the associated address makes the COA live on Primecoin blockchain. Primea COA addresses start with `APrimea`. The current live COAs are:
+
+* [`APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56.htm) - initial development sample manufactured in 2023.
+
+### Compatibility
+
 Currently testing is performed on various motherboards and NixOS.
 
 ```
