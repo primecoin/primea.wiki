@@ -26,6 +26,8 @@ Currently testing is performed on various motherboards and NixOS.
 ```
 Motherboard                    CPU          OS Qualified           Issues
 ------------------------------------------------------------------------------------------------------------------------------
+ASRock IMB-X1240-WV            i5-12500T    NixOS 23.05 Gnome
+
 Asus H610T D4 CSM              i5-12500T    NixOS 23.05 Gnome      BIOS: Monitor->Fan Speed Monitor->CPU Fan Speed->Ignore
                                i3-12100T    NixOS 23.05 Plasma
 
