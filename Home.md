@@ -38,8 +38,7 @@ Aaeon EMB-H81B                 i7-4765T     NixOS 23.05 Plasma     BIOS default 
                                                                    Mouse lagging with Unigine Valley on 22.11 Gnome
 
 ASRock IMB-183                 i7-4785T     Windows 7 Pro SP1      RAM support only up to total 16GB (2x8)
-                                                                   Noise when powered off
-                                                                   Unigine Valley (on NixOS) crashes with sound turned on when throttling
+                                            NixOS 23.05 Gnome
 
 Asus H81T                      i7-4765T                            Gnome task bar startup hang, not usable
                                                                    Plasma desktop empty but start menu working
