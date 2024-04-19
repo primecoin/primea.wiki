@@ -34,11 +34,11 @@ Asus H610T D4 CSM              i5-12500T    NixOS 23.05 Gnome      BIOS: Monitor
 Gigabyte GA-H110TN GSM PLUS    Celeron      NixOS 22.11 Gnome      RAM support only up to total 32GB (2x16)
                                G3900                               12V power - user mistake of 19V insertion possible
 
-Aaeon EMB-H81B                 i7-4765T     NixOS 23.05 Plasma     BIOS default has CPU turbo disabled
-                                                                   Mouse lagging with Unigine Valley on 22.11 Gnome
-
 ASRock IMB-183                 i7-4785T     Windows 7 Pro SP1      RAM support only up to total 16GB (2x8)
                                             NixOS 23.05 Gnome
+
+Aaeon EMB-H81B                 i7-4765T     NixOS 23.05 Plasma     BIOS default has CPU turbo disabled
+                                                                   Mouse lagging with Unigine Valley on 22.11 Gnome
 
 Asus H81T                      i7-4765T                            Gnome task bar startup hang, not usable
                                                                    Plasma desktop empty but start menu working
