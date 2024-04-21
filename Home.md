@@ -17,7 +17,7 @@ Primea is under initial design and testing process.
 
 Each unit comes with COA as Primea is designed to be a potential future collectible. COAs consist of custom optical discs with private keys. The first deposit into the associated address makes the COA live on Primecoin blockchain. Primea COA addresses start with `APrimea`. The current live COAs are:
 
-* [`APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56.htm) - initial development sample manufactured in 2023
+* [`APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56.htm) - _genesis_ - initial development sample manufactured in 2023
 * [`APrimeaBVaadh6brbKSaUMU2ULUwRED4h5`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaBVaadh6brbKSaUMU2ULUwRED4h5.htm) - second development sample manufactured MAR 2024
 ### Compatibility
 
@@ -44,3 +44,9 @@ Asus H81T                      i7-4765T                            Gnome task ba
                                                                    Plasma desktop empty but start menu working
 
 ```
+
+### Stress Test
+
+24 hours, ambient 25°C, NixOS 23.05, memtester + mprime + unigine valley
+
+* 20APR2024 - AS**R**ock IMB-**183**, **I**ntel Core i7-**4785**T, **C**rucial CT2KIT102464BF**16**0B (2x8GB), _genesis_
