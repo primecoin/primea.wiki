@@ -18,7 +18,7 @@ Primea is under initial design and testing process.
 Each unit comes with COA as Primea is designed to be a potential future collectible. COAs consist of custom optical discs with private keys. The first deposit into the associated address makes the COA live on Primecoin blockchain. Primea COA addresses start with `APrimea`. The current live COAs are:
 
 * [`APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56.htm) - _genesis_ - initial development sample manufactured in 2023
-* [`APrimeaBVaadh6brbKSaUMU2ULUwRED4h5`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaBVaadh6brbKSaUMU2ULUwRED4h5.htm) - second development sample manufactured MAR 2024
+* [`APrimeaBVaadh6brbKSaUMU2ULUwRED4h5`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaBVaadh6brbKSaUMU2ULUwRED4h5.htm) - _cypria_ - second development sample manufactured MAR 2024
 ### Compatibility
 
 Currently testing is performed on various motherboards and NixOS.
