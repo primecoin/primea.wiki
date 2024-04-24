@@ -10,7 +10,7 @@ Primea is under initial design and testing process.
 * Designed for extreme durability, serviceability and upgradability
 * Easy self repair or use local repair shop, say no to planned obsolescence
 * Technical support at Primecoin Discord
-* Date coded with serial number on Primecoin network in the form of a wallet account
+* Date coded with serial number on Primecoin network in the form of a Primecoin address
 * Accompanying custom made optical disc as certificate of authenticity
 
 ### Certificate of Authenticity
