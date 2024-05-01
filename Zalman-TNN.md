@@ -4,7 +4,7 @@ Zalman released the fanless full tower case TNN-500A in 2003 and updated with TN
 
 ![Zalman's celebrated TNN-500AF full tower case](https://www.quietpc.com/images/products/tnn500afopenline.jpg)
 
-To some degree, the appreciation of Zalman's TNN was also partly the reason that the idea of Primea came about.
+To some degree, the appreciation of Zalman's TNN was also partly the reason that the idea of Primea came about in 2023.
 
 ### Extending the Legacy
 
