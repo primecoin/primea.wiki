@@ -18,7 +18,7 @@ There were several sets of slightly different CPU blocks designed by Zalman. Eac
 
 ![58x58(?) hole pattern CPU blocks displayed in Computex 2004](https://images.anandtech.com/reviews/cases/computex2004/tnn500af_small.jpg)
 
-(CPU block photo courtesy of [anandtech](https://www.anandtech.com/show/1360/6]))
+(CPU block photo courtesy of [anandtech](https://www.anandtech.com/show/1360/6))
 
 There were at least three different sets, with different mounting hole patterns. We can differentiate them by their hole pattern dimensions (measured in millimeter w.r.t the centers of the holes), as 57x57, 58x58, 58x35. The one in the picture was likely the 58x58 version, on display at Computex Taipei in June 2004.
 
