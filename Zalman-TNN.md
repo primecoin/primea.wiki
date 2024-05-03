@@ -10,7 +10,7 @@ To some degree, the appreciation of Zalman's TNN was also partly the reason that
 
 ### Extending the Legacy
 
-To give kudos to Zalman TNN, Project Primea plans to design and manufacture parts to overcome the major hurdles of TNN upgrades and facilitate the refresh of TNNs to the latest of PC technologies. This should allow more TNNs stay in active use and extend their useful life.
+To give kudos to Zalman TNN, Project Primea plans to design and manufacture parts to overcome the major hurdles of TNN upgrades and facilitate the refresh of TNNs to the latest of PC technologies. This should allow more TNNs stay in active use and extend their useful life. For more information, visit [Primecoin Discord](https://discord.gg/TnsbjyHnBs) for latest discussions.
 
 ### Zalman CPU Blocks
 
