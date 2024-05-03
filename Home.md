@@ -9,7 +9,7 @@ Primea is under initial design and testing process.
 * Thin Mini-ITX standard
 * Designed for extreme durability, serviceability and upgradability
 * Easy self repair or use local repair shop, say no to planned obsolescence
-* Technical support at Primecoin Discord
+* Technical support at [Primecoin Discord](https://discord.gg/TnsbjyHnBs)
 * Date coded with serial number on Primecoin network in the form of a Primecoin address
 * Accompanying custom made optical disc as certificate of authenticity
 
