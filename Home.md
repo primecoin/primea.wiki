@@ -32,7 +32,7 @@ Asus H610T D4 CSM              i5-12500T    NixOS 23.05 Gnome      BIOS: Monitor
                                i3-12100T    NixOS 23.05 Plasma
 
 Gigabyte GA-H110TN GSM PLUS    Celeron      NixOS 22.11 Gnome      RAM support only up to total 32GB (2x16)
-                               G3900                               12V power - user mistake of 19V insertion possible
+                               G3900
 
 ASRock IMB-183                 i7-4785T     Windows 7 Pro SP1      RAM support only up to total 16GB (2x8)
                                             NixOS 23.05 Gnome
