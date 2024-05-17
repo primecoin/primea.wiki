@@ -31,8 +31,7 @@ ASRock IMB-X1240-WV            i5-12500T    NixOS 23.05 Gnome
 Asus H610T D4 CSM              i5-12500T    NixOS 23.05 Gnome      BIOS: Monitor->Fan Speed Monitor->CPU Fan Speed->Ignore
                                i3-12100T    NixOS 23.05 Plasma
 
-Gigabyte GA-H110TN GSM PLUS    Celeron      NixOS 22.11 Gnome
-                               G3900
+Gigabyte GA-H110TN GSM PLUS    i7-7700T     NixOS 22.11 Gnome
 
 ASRock IMB-183                 i7-4785T     Windows 7 Ultimate
                                             NixOS 23.05 Gnome
