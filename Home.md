@@ -46,6 +46,7 @@ Asus H81T                      i7-4765T                            Gnome task ba
 
 ### Stress Test
 
-24 hours, ambient 25°C, NixOS 23.05, memtester + mprime + unigine valley
+24 hours, ambient 25°C, NixOS 23.05 Stoat, memtester + mprime + unigine valley
 
+* 19MAY2024 - AS**R**ock Industrial IMB-X**124**0-WV, **I**ntel Core i5-**125**00T, **N**emix MSE38400-**618** (1x16GBxECC), _hulu_
 * 20APR2024 - AS**R**ock IMB-**183**, **I**ntel Core i7-**4785**T, **C**rucial CT2KIT102464BF**16**0B (2x8GB), _ava_
