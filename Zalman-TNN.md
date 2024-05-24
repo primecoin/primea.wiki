@@ -25,3 +25,6 @@ There were at least three different sets, with different mounting hole patterns.
 ### TNN Upgrade HOWTOs
 
 TODO
+
+References:
+* [silentpcreview forum topic 54002](https://silentpcreview.com/forums/viewtopic.php?f=14&t=54002)
