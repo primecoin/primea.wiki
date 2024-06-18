@@ -32,7 +32,14 @@ Primea's initial debut of TNN upgrade support is the CPU block for Intel socket 
 
 ### TNN Upgrade HOWTO - Power Supply
 
-TODO
+TNNs have an unfortunate design decision to use proprietary form factor power supplies, designed by Zalman for TNN only. The original power supplies of TNN-500A and TNN-500AF had some quality issues that a majority of them failed through the years, with no direct replacement that can fit in the same proprietary form factor.
+
+Power supply upgrade options for TNN:
+
+* Standard ATX power supply, mounted in the location of 5.25" bays at the top of TNN-500A and TNN-500AF. As 5.25" bay is less and less used in recent years, this is no longer a significant compromise for many users.
+* External AC adapter with interal pico-PSU style power supply.
+* External AC adapter, thin Mini-ITX motherboard.
+* Proprietary form factor power supplies smaller than ATX.
 
 References:
 * [silentpcreview forum topic 54002](https://silentpcreview.com/forums/viewtopic.php?f=14&t=54002)
