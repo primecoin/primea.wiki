@@ -39,7 +39,7 @@ SHA2-256(/media/ubuntu/Noble-Numbat-ISO/ubuntu-24.04-desktop-amd64.iso)= 81fae9c
 
 ```bash
 # Install Grub2 to the SSD
-sudo grub-install /dev/nvme0n1 --skip-fs-probe --boot-directory=/media/ubuntu/Noble-Numbat-ISO/boot --efi-directory=/media/ubuntu/EFI
+$ sudo grub-install /dev/nvme0n1 --skip-fs-probe --boot-directory=/media/ubuntu/Noble-Numbat-ISO/boot --efi-directory=/media/ubuntu/EFI
 ```
 
 Now Grub is installed we can restart (remove the USB drive) and boot into the grub terminal off the SSD.
