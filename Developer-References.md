@@ -1,6 +1,6 @@
 ## Ubuntu References
 
-### Installation of Ubuntu ISO to SSD
+### Boot Ubuntu ISO off SSD
 
 Ubuntu can boot ISO off SSD so USB boot drive is no longer required. Ubuntu provides more detailed [instructions](https://help.ubuntu.com/community/Grub2/ISOBoot#Installing_Ubuntu_from_a_Menuentry_Boot). Here we give a short version of it starting with a new SSD.
 
