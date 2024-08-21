@@ -1,6 +1,6 @@
 ### Installation Instructions
 
-1) Unplug power and other cables from the motherboard.
+1) Unplug power and other cables from the motherboard and remove existing CPU fan/heatsink assembly if applicable.
 
 ⚠WARNING: Assemble with cables connected to the motherboard may damage the motherboard or CPU.
 
