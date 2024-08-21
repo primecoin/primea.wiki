@@ -18,6 +18,8 @@
 
 ⚠WARNING: Double check that insulation side of the backplate is the side in contact with the underside of the motherboard. Assemble with the bare side of the backplate facing motherboard may damage the motherboard.
 
+⚠WARNING: If a component on the underside of the motherboard interferes or in contact with the bare surfaces of the backplate, the motherboard is not compatible. Contact support and provide the motherboard model information.
+
 6) Gently tighten the 4 factory torx screws in turn to complete assembly.
 
 ⚠WARNING: Do not overtighten the torx socket screws, otherwise motherboard may be damaged.
