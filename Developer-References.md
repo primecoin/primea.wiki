@@ -68,7 +68,7 @@ boot
 
 ### Zotac ZBOX Magnus EN1060(K)/EN1070(K)
 
-One of the most modular and serviceable mini PC's ever designed, the [ZBOX Magnus](https://www.zotac.com/us/product/mini_pcs/magnus-en1070k) runs with an Intel desktop 35W CPU and an nVidia pascal MXM card. It can be updated to a max of 2x16GB RAM and 2x SATA SSD.
+One of the most modular and serviceable mini PC's ever designed, the [ZBOX Magnus](https://www.zotac.com/us/product/mini_pcs/magnus-en1070k) runs with an Intel desktop 35W CPU and an nVidia pascal [MXM card](https://forums.tomsguide.com/threads/successful-mxm-gpu-upgraded-laptops.418038/post-1791811). It can be updated to a max of 2x16GB RAM and 2x SATA SSD.
 
 ![Zotac's MXM pascal for ZBOX Magnus](https://www.funkykit.com/wp-content/uploads/2016/11/IMG_0055.jpg)
 
