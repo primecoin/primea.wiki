@@ -78,7 +78,7 @@ Ubuntu installs with some [caveats](https://askubuntu.com/questions/1005802/inst
 
 ![Install nVidia drivers during installation](https://selftuts.in/wp-content/uploads/2024/04/image-115.png)
 
-Proprietary software installation option of Ubuntu 24.04 Noble Numbat, screenshot courtesy of [SelfTuts 30 APR 2024](https://selftuts.in/install-ubuntu-24-on-virtualbox/)
+Proprietary software installation option of Ubuntu 24.04 Noble Numbat, screenshot courtesy of [SelfTuts, 30 APR 2024](https://selftuts.in/install-ubuntu-24-on-virtualbox/)
 
 After installation and booting into SSD, only the cuda toolkit is needed for Primecoin mining to work on the pascal GPU.
 
