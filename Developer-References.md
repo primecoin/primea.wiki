@@ -74,7 +74,13 @@ One of the most modular and serviceable mini PC's ever designed, the [ZBOX Magnu
 
 Zotac's MXM pascal GPU photo courtesy of [FunkyKit, 10 NOV 2016](https://www.funkykit.com/articles/featured/preview-zotac-zbox-magnus-en1070-gaming-mini-pc/)
  
-Ubuntu installs with some [caveats](https://askubuntu.com/questions/1005802/installation-problem-zotac-zbox-en1060). The `nomodeset` boot option needs to be edited in when booting the live USB drive (type `e` at the grub option at boot). Make sure wired Internet is connected and tick the `install third-party software for graphics and Wi-Fi hardware` option during the interactive setup dialogs. After installation and booting into SSD, only the cuda toolkit is needed for Primecoin mining to work on the pascal GPU.
+Ubuntu installs with some [caveats](https://askubuntu.com/questions/1005802/installation-problem-zotac-zbox-en1060). The `nomodeset` boot option needs to be edited in when booting the live USB drive (type `e` at the grub option at boot). Make sure wired Internet is connected and tick the `install third-party software for graphics and Wi-Fi hardware` option during the interactive setup dialogs.
+
+![Install nVidia drivers during installation](https://selftuts.in/wp-content/uploads/2024/04/image-115.png)
+
+Proprietary software installation option of Ubuntu 24.04 Noble Numbat, screenshot courtesy of [SelfTuts 30 APR 2024](https://selftuts.in/install-ubuntu-24-on-virtualbox/)
+
+After installation and booting into SSD, only the cuda toolkit is needed for Primecoin mining to work on the pascal GPU.
 
 ```bash
 # Prerequisite for Primecoin mining
