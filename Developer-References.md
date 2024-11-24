@@ -63,3 +63,17 @@ initrd (loop)/casper/initrd
 # Now ready to boot ISO from the SSD!
 boot
 ```
+
+## Favorite Hardwares
+
+### Zotac ZBox Magnus EN1060(K)/EN1070(K)
+
+One of the most modular and serviceable mini PC's ever designed, the [ZBOX Magnus](https://www.funkykit.com/articles/featured/preview-zotac-zbox-magnus-en1070-gaming-mini-pc/) runs with an Intel desktop 35W CPU and an nVidia pascal MXM card. It can be updated to a max of 2x16GB RAM and 2x SATA SSD.
+
+Ubuntu installs with some caveats. The 'nomodeset' boot option needs to be edited in when booting the live USB drive (type 'e' at the grub option at boot). Make sure wired Internet is connected and tick the proprietary driver installation option during the interactive setup dialogs. After installation and booting into SSD, only the cuda toolkit is needed for Primecoin mining to work on pascal
+
+```bash
+# Prerequisite for Primecoin mining
+sudo apt install nvidia-cuda-toolkit -y
+nvcc --version
+```
