@@ -72,7 +72,7 @@ One of the most modular and serviceable mini PC's ever designed, the [ZBOX Magnu
 
 ![Zotac's MXM pascal for ZBOX Magnus](https://www.funkykit.com/wp-content/uploads/2016/11/IMG_0055.jpg)
 
-Zotac's MXM pascal GPU photo courtesy of [FunkyKit, 10 NOV 2016](https://www.funkykit.com/articles/featured/preview-zotac-zbox-magnus-en1070-gaming-mini-pc/)
+Zotac's MXM pascal GPU, photo courtesy of [FunkyKit, 10 NOV 2016](https://www.funkykit.com/articles/featured/preview-zotac-zbox-magnus-en1070-gaming-mini-pc/)
  
 Ubuntu installs with some [caveats](https://askubuntu.com/questions/1005802/installation-problem-zotac-zbox-en1060). The `nomodeset` boot option needs to be edited in when booting the live USB drive (type `e` at the grub option at boot). Make sure wired Internet is connected and tick the `install third-party software for graphics and Wi-Fi hardware` option during the interactive setup dialogs.
 
