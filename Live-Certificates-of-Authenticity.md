@@ -1,5 +1,7 @@
 ### Primea CC Series Thin-ITX Mini PC
 
+Primea certificates of authenticity are live when they receive a deposit transaction on the Primecoin blockchain.
+
 * [`APrimeaEQYnh6UU4UBwgqD1Sg4C7pwUkcf`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaEQYnh6UU4UBwgqD1Sg4C7pwUkcf.htm) - _huub_ - 7th development sample manufactured OCT 2024
 * [`APrimeaFpqmK9C2gKSFVpnD2dUeaQfaLDg`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaFpqmK9C2gKSFVpnD2dUeaQfaLDg.htm) - _puea_ - sixth development sample manufactured AUG 2024
 * [`APrimeaEkH5bDxUAV1F39t12KBgedQ7NWx`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaEkH5bDxUAV1F39t12KBgedQ7NWx.htm) - _hua_ - fifth development sample manufactured JUL 2024
