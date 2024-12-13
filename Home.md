@@ -15,7 +15,7 @@ Primea is under initial design and testing process.
 
 ### Certificate of Authenticity
 
-Each unit comes with COA as Primea is designed to be a potential future collectible. COAs consist of custom optical discs with private keys. The first deposit into the associated address makes the COA live on Primecoin blockchain. Primea COA addresses start with `APrimea`. The current live COAs are:
+Each unit comes with COA as Primea is designed to be a potential future collectible. COAs of Primea computers consist of custom optical discs with private keys. The first deposit into the associated address makes the COA live on Primecoin blockchain. Primea COA addresses start with `APrimea`. The current live COAs are:
 
 * [`APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56.htm) - _ava_ - initial development sample manufactured JULY 2023
 * [`APrimeaBVaadh6brbKSaUMU2ULUwRED4h5`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaBVaadh6brbKSaUMU2ULUwRED4h5.htm) - _hulu_ - second development sample manufactured MAR 2024
