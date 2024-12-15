@@ -12,4 +12,5 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Other Primea Products
 
+* [`ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa`](https://chainz.cryptoid.info/xpm/address.dws?ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa.htm) - first ITX test bench manufactured AUG 2023
 * [`ATBench5dNhXBw8HaXJCGJkS9YzUfbEGtv`](https://chainz.cryptoid.info/xpm/address.dws?ATBench5dNhXBw8HaXJCGJkS9YzUfbEGtv.htm) - second ITX test bench manufactured DEC 2024
