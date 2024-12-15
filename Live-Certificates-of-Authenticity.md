@@ -8,7 +8,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 * [`APrimeaDZ6nheUd8Bz5xTZs1GdMAisUjZ2`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaDZ6nheUd8Bz5xTZs1GdMAisUjZ2.htm) - _maisu_ - fourth development sample manufactured MAY 2024
 * [`APrimeaCgDXZ6SL6Vw2nGdskJzriNoPhps`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaCgDXZ6SL6Vw2nGdskJzriNoPhps.htm) - _rino_ - third development sample manufactured APR 2024
 * [`APrimeaBVaadh6brbKSaUMU2ULUwRED4h5`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaBVaadh6brbKSaUMU2ULUwRED4h5.htm) - _hulu_ - second development sample manufactured MAR 2024
-* [`APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56.htm) - _ava_ - initial development sample manufactured JULY 2023
+* [`APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaAxuvAfw8eJsXVCqcrZqa7H2gU56.htm) - _ava_ - initial development sample manufactured JUL 2023
 
 ### Other Primea Products
 
