@@ -15,11 +15,19 @@ Going back to the root of the original PC culture of modularity, user maintainab
 ### Specifications
 
 ```
-Configuration: Intel LGA1700, DDR4
+Configuration: AMD AM5
+Form Factor:   Thin Mini-ITX
+Processor:     AMD AM5 Socket
+               AMD Ryzen 5 8500GE
+Memory:        32GB SODIMM DDR5 SDRAM
+SSD:           2TB m.2 2280 NVMe SSD
+               Western Digital SN850X
+
+Configuration: Intel LGA1700
 Form Factor:   Thin Mini-ITX
 Processor:     Intel LGA1700 Socket
                Intel Core i5-12500T
 Memory:        32GB SODIMM DDR4 SDRAM
-SSD:           1TB m.2 2280 NVMe SSD
+SSD:           2TB m.2 2280 NVMe SSD
                Western Digital SN850X
 ```
