@@ -64,6 +64,40 @@ initrd (loop)/casper/initrd
 boot
 ```
 
+## New Intelligence
+
+### Running AI Models (Experimental)
+
+Yes you can run some AI models on Primea Mini PC's!
+
+```sh
+# Install ollama
+# There is no need to manually install ROCm for AMD APU
+# ollama will auto install ROCm
+curl -fsSL https://ollama.com/install.sh | sh
+
+# Download model, e.g. deepseek r1
+ollama pull deepseek-r1
+
+# Install rocm-smi for GPU monitoring
+sudo apt install rocm-smi ttyplot
+```
+
+Here is a simple script for monitoring GPU utilization:
+
+```sh
+# monitor.sh
+while true; do
+  rocm-smi --showuse | grep "GPU use" |grep -Eo '[0-9]{1,3}$'
+  sleep 1
+done
+```
+
+Monitor GPU utilization with real time plot:
+```sh
+bash monitor.sh |ttyplot -t "GPU utilization" -u "%"
+```
+
 ## Favorite Hardwares
 
 ### Zotac ZBOX Magnus EN1060(K)/EN1070(K)
