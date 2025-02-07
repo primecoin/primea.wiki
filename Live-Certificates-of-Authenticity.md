@@ -2,6 +2,8 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Primea Fanless Thin-ITX Mini PC
 
+* [`APrimeaENoBotsjerVXPaH8dNwC4NfFSXX`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaENoBotsjerVXPaH8dNwC4NfFSXX.htm) - _eno_ - 10th development sample manufactured JAN 2025
+* [`APrimeaRqkaNRwPz3DekEFid3Hep1z1sL9`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaRqkaNRwPz3DekEFid3Hep1z1sL9.htm) - _kan_ - 9th development sample manufactured JAN 2025
 * [`APrimeaMzpMNNbg2tFhYkdMvhgdjRQTRXp`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaMzpMNNbg2tFhYkdMvhgdjRQTRXp.htm) - _hyk_ - 8th development sample manufactured OCT 2024
 * [`APrimeaEQYnh6UU4UBwgqD1Sg4C7pwUkcf`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaEQYnh6UU4UBwgqD1Sg4C7pwUkcf.htm) - _huub_ - 7th development sample manufactured OCT 2024
 * [`APrimeaFpqmK9C2gKSFVpnD2dUeaQfaLDg`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaFpqmK9C2gKSFVpnD2dUeaQfaLDg.htm) - _puea_ - sixth development sample manufactured AUG 2024
