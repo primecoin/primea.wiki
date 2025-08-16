@@ -16,9 +16,9 @@ To give kudos to Zalman TNN, Project Primea plans to design and manufacture part
 
 There were several sets of slightly different CPU blocks designed by Zalman. Each set consists of a lower block and an upper block. Lower block is made of gold plated copper, upper block blue anodized aluminum.
 
-![58x58(?) hole pattern CPU blocks displayed in Computex 2004](https://images.anandtech.com/reviews/cases/computex2004/tnn500af_small.jpg)
+![58x58(?) hole pattern CPU blocks displayed in Computex 2004](https://web.archive.org/web/20240905232352im_/https://images.anandtech.com/reviews/cases/computex2004/tnn500af_small.jpg)
 
-(CPU block photo courtesy of [AnandTech, 26 JUN 2004](https://www.anandtech.com/show/1360/6))
+(CPU block photo courtesy of [AnandTech, 26 JUN 2004](https://web.archive.org/web/20240908094554/https://www.anandtech.com/show/1360/6))
 
 There were at least three different sets, with different mounting hole patterns. We can differentiate them by their hole pattern dimensions (measured in millimeter w.r.t the centers of the holes), as 57x57, 58x58, 58x35. The one in the picture was likely the 58x58 version, on display at Computex Taipei in June 2004.
 
