@@ -18,7 +18,7 @@ Going back to the root of the original PC culture of modularity, user maintainab
 Configuration: AMD
 Form Factor:   Thin Mini-ITX
 Processor:     AMD AM5 Socket - AMD Ryzen 5 8500GE
-Memory:        32GB SODIMM DDR5 SDRAM
+Memory:        48GB(2x24GB) SODIMM DDR5 SDRAM
 SSD:           2TB m.2 2280 NVMe SSD - Western Digital SN850X
 
 Configuration: Intel
