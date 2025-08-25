@@ -19,5 +19,6 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Other Primea Products
 
+* [`ATNNzhFtm2DCXcWafahC8zRZx9i1LRe1ar`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzhFtm2DCXcWafahC8zRZx9i1LRe1ar.htm) - _wafa_ - H2.3 TNN LGA1700/1851 CPU block dated Y12M05
 * [`ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa`](https://chainz.cryptoid.info/xpm/address.dws?ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa.htm) - first ITX test bench manufactured AUG 2023
 * [`ATBench5dNhXBw8HaXJCGJkS9YzUfbEGtv`](https://chainz.cryptoid.info/xpm/address.dws?ATBench5dNhXBw8HaXJCGJkS9YzUfbEGtv.htm) - second ITX test bench manufactured DEC 2024
