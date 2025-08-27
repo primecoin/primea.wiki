@@ -46,8 +46,8 @@ References:
 
 ![Fanless ATX power supply with front door open](https://raw.githubusercontent.com/primecoin/primea/main/tnn/seasonic-fanless.front.png)
 
-(Fanless ATX power supply mounted inside TNN-500AF taking 5.25" bays)
+(Fanless ATX power supply mounted inside TNN-500AF taking 5.25" bays, with front door open)
 
 ![Fanless ATX power supply with left side panel open](https://raw.githubusercontent.com/primecoin/primea/main/tnn/seasonic-fanless.back.png)
 
-(Fanless ATX power supply braced and mounted inside TNN-500AF connected to the power switch)
+(Fanless ATX power supply braced and mounted inside TNN-500AF connected to the power switch, with left side panel open)
