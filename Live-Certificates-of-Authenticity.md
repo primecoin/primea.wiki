@@ -2,6 +2,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Primea Fanless Thin-ITX Mini PC
 
+* [`APrimeaFyAqtyxMojb4fneaFDPsGwzdNpe`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaFyAqtyxMojb4fneaFDPsGwzdNpe.htm) - _fya_ - 15/qualification sample dated POCY13 CHNM06L
 * [`APrimeaM2rPJt8dRuQ3euTRLuHcrcZJQKV`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaM2rPJt8dRuQ3euTRLuHcrcZJQKV.htm) - _luc_ - 14/qualification sample dated POCY13 CHNM06
 * [`APrimeaFmzjcsEJLT9afzXmqJPSDMK8tRy`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaFmzjcsEJLT9afzXmqJPSDMK8tRy.htm) - _tafy_ - 13/qualification sample dated POCY13 CHNM06
 * [`APrimeaYScVSxJ8WdBJFFQ4Ca9fmQ4HpG3`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaYScVSxJ8WdBJFFQ4Ca9fmQ4HpG3.htm) - _cam_ - 12/qualification sample dated POCY13 CHNM04
@@ -21,5 +22,5 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 * [`ATNNzF3ffFYidDz64WbJ5wEyDB33yyxRjV`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzF3ffFYidDz64WbJ5wEyDB33yyxRjV.htm) - _weyd_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
 * [`ATNNzhFtm2DCXcWafahC8zRZx9i1LRe1ar`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzhFtm2DCXcWafahC8zRZx9i1LRe1ar.htm) - _wafah_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
-* [`ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa`](https://chainz.cryptoid.info/xpm/address.dws?ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa.htm) - _kaam_ engineering sample test bench dated POCY11 CHNM05
+* [`ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa`](https://chainz.cryptoid.info/xpm/address.dws?ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa.htm) - _kaam_ - engineering sample test bench dated POCY11 CHNM05
 * [`ATBench5dNhXBw8HaXJCGJkS9YzUfbEGtv`](https://chainz.cryptoid.info/xpm/address.dws?ATBench5dNhXBw8HaXJCGJkS9YzUfbEGtv.htm) - _hax_ - ITX test bench dated POCY12 CHNM10
