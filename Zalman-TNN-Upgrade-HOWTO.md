@@ -24,11 +24,15 @@ There were at least three different sets, with different mounting hole patterns.
 
 ### Zalman TNN Upgrade HOWTO - CPU and Motherboard
 
-![CPU block for Intel 1700 socket](https://raw.githubusercontent.com/primecoin/primea/main/tnn/primea-h2.3-12.05.png)
+![H2.3 CPU block for Intel LGA 1700](https://raw.githubusercontent.com/primecoin/primea/main/tnn/primea-h2.3-12.05.png)
 
-(Primea CPU block for Intel LGA 1700, Alder Lake and Raptor Lake)
+(Primea H2.3 CPU block for Intel LGA 1700, Alder Lake and Raptor Lake)
 
-Primea's initial debut of TNN upgrade support is the CPU block for Intel socket V aka LGA 1700. Primea's CPU block is designed to be compatible with the upper CPU block of the 2 of the 3 sets of Zalman CPU blocks (57x57 and 58x35). The Z-height is raised to improve clearance thus compatibility with latest motherboards. At the new Z-height the heatpipes can easily clear RAM and most VRM heatsinks. Primea TNN CPU block can also be used with other fanless cases using 6mm round heatpipes like the TNNs.
+Primea's initial debut of TNN upgrade support is the H2.3 CPU block for Intel socket V aka LGA 1700. Primea's CPU block is designed to be compatible with the upper CPU block of the 2 of the 3 sets of Zalman CPU blocks (57x57 and 58x35). The Z-height is raised to improve clearance thus compatibility with latest motherboards. At the new Z-height the heatpipes can easily clear RAM and most VRM heatsinks. Primea TNN CPU block can also be used with other fanless cases using 6mm round heatpipes like the TNNs.
+
+![H2.3 in TNN-500AF](https://raw.githubusercontent.com/primecoin/primea/main/tnn/cwwk-Q670-4L.png)
+
+(Primea H2.3 CPU block installed inside TNN-500AF with original Zalman upper block)
 
 ### Zalman TNN Upgrade HOWTO - Power Supply
 
