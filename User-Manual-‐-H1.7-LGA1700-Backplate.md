@@ -4,13 +4,13 @@
 
 ⚠WARNING: Assemble with cables connected to the motherboard may damage the motherboard or CPU.
 
-2) Release the CPU lever of the LGA CPU socket.
+2) Release the CPU lever of the LGA CPU socket. Remove existing CPU and put on the original factory socket cover if applicable.
 
 ⚠WARNING: Not releasing the CPU lever during disassembly of the factory backplate may cause damages as the lever holds a strong spring force which can project parts off the motherboard.
 
 3) Use torx bit screw driver (size T20) to unscrew the 4 torx socket screws holding the CPU retention mechanism.
 
-⚠WARNING: Avoid touching the pin arrays inside the CPU socket otherwise the socket and motherboard could be damaged. It is recommended that the protective cover of the socket or the CPU be left in the socket for additional protection during the installation.
+⚠WARNING: Avoid touching the pin arrays inside the CPU socket otherwise the socket and motherboard would be damaged. It is strongly recommended that the original factory socket cover be left on the socket during the installation.
 
 4) Keeping the motherboard facing upward, remove the factory backplate from the underside of the motherboard.
 
