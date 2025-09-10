@@ -23,7 +23,7 @@ SSD:           2TB m.2 2280 NVMe SSD - Western Digital SN850X
 
 Configuration: Intel
 Form Factor:   Thin Mini-ITX
-Processor:     Intel LGA1700 Socket - Intel Core i5-12500T
-Memory:        32GB SODIMM DDR4 SDRAM
+Processor:     Intel LGA1851 Socket - Intel Core Ultra 5 245T
+Memory:        48GB(2x24GB) SODIMM DDR5 SDRAM
 SSD:           2TB m.2 2280 NVMe SSD - Western Digital SN850X
 ```
