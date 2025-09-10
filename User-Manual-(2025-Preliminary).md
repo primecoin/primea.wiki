@@ -4,8 +4,9 @@ Going back to the root of the original PC culture of modularity, user maintainab
 
 ### Features
 
-* Thin Mini-ITX standard based design
+* Standard based thin Mini-ITX form factor
 * Fanless design
+* Specifically designed for extended service life
 * Low maintenance, high repairability/serviceability
 * 35-watt desktop processor platforms by Intel/AMD
 * Socketed CPU
