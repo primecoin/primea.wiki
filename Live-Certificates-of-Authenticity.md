@@ -2,6 +2,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Primea Fanless Thin-ITX Mini PC
 
+* [`APrimeaR4DiyTBwXU9FC5dQPfz7oGYbSEk`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaR4DiyTBwXU9FC5dQPfz7oGYbSEk.htm) - _sek_ - 17/engineering sample dated POCY13 CHNM06L
 * [`APrimeaXZzweNXbfuim4VZnXwf76N9EkkD`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaXZzweNXbfuim4VZnXwf76N9EkkD.htm) - _zwen_ - 16/qualification sample dated POCY13 CHNM06L
 * [`APrimeaFyAqtyxMojb4fneaFDPsGwzdNpe`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaFyAqtyxMojb4fneaFDPsGwzdNpe.htm) - _fya_ - 15/qualification sample dated POCY13 CHNM06L
 * [`APrimeaM2rPJt8dRuQ3euTRLuHcrcZJQKV`](https://chainz.cryptoid.info/xpm/address.dws?APrimeaM2rPJt8dRuQ3euTRLuHcrcZJQKV.htm) - _luc_ - 14/qualification sample dated POCY13 CHNM06
