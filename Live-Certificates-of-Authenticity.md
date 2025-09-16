@@ -22,6 +22,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Other Primea Products
 
+* [`ATNNzk9scegWkdsfKGdQgKEDNprv8EndKQ`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzk9scegWkdsfKGdQgKEDNprv8EndKQ.htm) - _ked_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
 * [`ATNNzBPQqM365EDCdRuBJAg7TeECF29bKb`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzBPQqM365EDCdRuBJAg7TeECF29bKb.htm) - _rubj_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
 * [`ATNNzF3ffFYidDz64WbJ5wEyDB33yyxRjV`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzF3ffFYidDz64WbJ5wEyDB33yyxRjV.htm) - _weyd_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
 * [`ATNNzhFtm2DCXcWafahC8zRZx9i1LRe1ar`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzhFtm2DCXcWafahC8zRZx9i1LRe1ar.htm) - _wafah_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
