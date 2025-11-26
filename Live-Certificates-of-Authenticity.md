@@ -25,6 +25,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Other Primea Products
 
+* [`ATNN5AFeE3NvgsGeN6XAuFyMHLTmNujpHL`](https://chainz.cryptoid.info/xpm/address.dws?ATNN5AFeE3NvgsGeN6XAuFyMHLTmNujpHL.htm) - _aufy_ - Zalman TNN-500AF fanless case refurbished POCY13 CHNM10
 * [`ATNNzk9scegWkdsfKGdQgKEDNprv8EndKQ`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzk9scegWkdsfKGdQgKEDNprv8EndKQ.htm) - _ked_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
 * [`ATNNzBPQqM365EDCdRuBJAg7TeECF29bKb`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzBPQqM365EDCdRuBJAg7TeECF29bKb.htm) - _rubj_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
 * [`ATNNzF3ffFYidDz64WbJ5wEyDB33yyxRjV`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzF3ffFYidDz64WbJ5wEyDB33yyxRjV.htm) - _weyd_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
