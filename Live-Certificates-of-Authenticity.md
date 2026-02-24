@@ -31,6 +31,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Other Primea Products
 
+* [`ATX12BsnSb8aTBDVNF4bCpWKWwbe3azY2A`](https://chainz.cryptoid.info/xpm/address.dws?ATX12BsnSb8aTBDVNF4bCpWKWwbe3azY2A.htm) - _beaz_ - ATX12MM blue led power switch POCY13 CHNM11
 * [`ATX12BdTmGVH2fv5ozw6m8MozZWJhTPDbP`](https://chainz.cryptoid.info/xpm/address.dws?ATX12BdTmGVH2fv5ozw6m8MozZWJhTPDbP.htm) - _mozz_ - ATX12MM blue led power switch POCY13 CHNM11
 * [`APingerC6Mkf11PyWsZqdNXPheyTf6oLrm`](https://chainz.cryptoid.info/xpm/address.dws?APingerC6Mkf11PyWsZqdNXPheyTf6oLrm.htm) - _phey_ - A1.1 pinger POCY12 CHNM10
 * [`ATNN5AFeE3NvgsGeN6XAuFyMHLTmNujpHL`](https://chainz.cryptoid.info/xpm/address.dws?ATNN5AFeE3NvgsGeN6XAuFyMHLTmNujpHL.htm) - _aufy_ - Zalman TNN-500AF fanless case refurbished POCY13 CHNM10
