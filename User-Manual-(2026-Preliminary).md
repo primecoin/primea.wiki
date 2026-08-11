@@ -19,12 +19,12 @@ Going back to the root of the original PC culture of modularity, user maintainab
 Configuration: AMD
 Form Factor:   Thin Mini-ITX
 Processor:     AMD AM5 Socket - AMD Ryzen 5 8500GE
-Memory:        48GB(2x24GB) SODIMM DDR5 SDRAM
-SSD:           2TB m.2 2280 NVMe SSD - Western Digital SN850X
+Memory:        Up to 64GB(2x32GB) SODIMM DDR5 SDRAM
+SSD:           Up to 4TB m.2 2280 NVMe SSD - Western Digital SN7100
 
 Configuration: Intel
 Form Factor:   Thin Mini-ITX
 Processor:     Intel LGA1851 Socket - Intel Core Ultra 5 245T
-Memory:        48GB(2x24GB) SODIMM DDR5 SDRAM
-SSD:           2TB m.2 2280 NVMe SSD - Western Digital SN850X
+Memory:        Up to 64GB(2x32GB) SODIMM DDR5 SDRAM
+SSD:           Up to 4TB m.2 2280 NVMe SSD - Western Digital SN7100
 ```
