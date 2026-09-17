@@ -33,6 +33,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Other Primea Products
 
+* [`ATX12BsRZsHpj6tZYf8VMzNTKtYqpapzmL`](https://chainz.cryptoid.info/xpm/address.dws?ATX12BsRZsHpj6tZYf8VMzNTKtYqpapzmL.htm) - _pap_ - ATX12MM blue led power switch POCY14 CHNM01
 * [`ATX12BrXBNMS3nDuewXwvdbp3w8qJwLJVJ`](https://chainz.cryptoid.info/xpm/address.dws?ATX12BrXBNMS3nDuewXwvdbp3w8qJwLJVJ.htm) - _duew_ - ATX12MM blue led power switch POCY14 CHNM01
 * [`ATX12B9NfVHAxQ1jpSghKnymK7ku4BrfK2`](https://chainz.cryptoid.info/xpm/address.dws?ATX12B9NfVHAxQ1jpSghKnymK7ku4BrfK2.htm) - _nym_ - ATX12MM blue led power switch POCY14 CHNM01
 * [`ATX12BrbqwJUYjzHvc1KBLfzSwF5PwXhs3`](https://chainz.cryptoid.info/xpm/address.dws?ATX12BrbqwJUYjzHvc1KBLfzSwF5PwXhs3.htm) - _juy_ - ATX12MM blue led power switch POCY14 CHNM01
