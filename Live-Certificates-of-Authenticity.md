@@ -48,3 +48,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 * [`ATNNzhFtm2DCXcWafahC8zRZx9i1LRe1ar`](https://chainz.cryptoid.info/xpm/address.dws?ATNNzhFtm2DCXcWafahC8zRZx9i1LRe1ar.htm) - _wafah_ - H2.3 TNN LGA1700/1851 CPU block dated POCY12 CHNM05
 * [`ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa`](https://chainz.cryptoid.info/xpm/address.dws?ATBenchTDkAam3gsfAnVi8TTMZqxEDsyUa.htm) - _kaam_ - engineering sample test bench dated POCY11 CHNM05
 * [`ATBench5dNhXBw8HaXJCGJkS9YzUfbEGtv`](https://chainz.cryptoid.info/xpm/address.dws?ATBench5dNhXBw8HaXJCGJkS9YzUfbEGtv.htm) - _hax_ - ITX test bench dated POCY12 CHNM10
+
+### Starry Wisdom Products
+
+* [`AStarryBtqpYnYVBYaiJ1iViSRkhdU1q5X`](https://chainz.cryptoid.info/xpm/address.dws?AStarryBtqpYnYVBYaiJ1iViSRkhdU1q5X.htm) - _yai_ - Sun Tzu's Computational Classic POCY14 CHNM08
