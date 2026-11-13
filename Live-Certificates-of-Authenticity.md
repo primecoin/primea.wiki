@@ -58,6 +58,7 @@ Primea certificates of authenticity are live when they receive a deposit transac
 
 ### Starry Wisdom Products
 
+* [`AStarryRfZZkuapagxrykJc27x8XH2UzB6`](https://chainz.cryptoid.info/xpm/address.dws?AStarryRfZZkuapagxrykJc27x8XH2UzB6.htm) - _kaupa_ - Sun Tzu's Computational Classic POCY14 CHNM10
 * [`AStarry7RNo7y2pdhELK9s8GnbWKTKStKf`](https://chainz.cryptoid.info/xpm/address.dws?AStarry7RNo7y2pdhELK9s8GnbWKTKStKf.htm) - _noy_ - Sun Tzu's Computational Classic POCY14 CHNM10
 * [`AStarryJU3NE4WKoDfe6osoy8GCa4566Sh`](https://chainz.cryptoid.info/xpm/address.dws?AStarryJU3NE4WKoDfe6osoy8GCa4566Sh.htm) - _june_ - Sun Tzu's Computational Classic POCY14 CHNM10
 * [`AStarry967XbMiNB6vFJy8q1BZa8u3y2u6`](https://chainz.cryptoid.info/xpm/address.dws?AStarry967XbMiNB6vFJy8q1BZa8u3y2u6.htm) - _min_ - Sun Tzu's Computational Classic POCY14 CHNM09
